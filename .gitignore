@@ -1,0 +1,14 @@
+# PlatformIO build output
+firmware/.pio/
+
+# Android build output
+android-app/.gradle/
+android-app/app/build/
+android-app/build/
+android-app/local.properties
+android-app/.idea/
+*.iml
+
+# macOS
+.DS_Store
+**/.DS_Store
